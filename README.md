@@ -1,12 +1,12 @@
 # VIPCGRL: Vision-Instructed Reinforcement Learning for Procedural Content Generation
 
-Human-Aligned Procedural Level Generation Reinforcement Learning via Text-Level-Sketch Shared Representation.
+*Human-Aligned Procedural Level Generation Reinforcement Learning via Text-Level-Sketch Shared Representation*, *IEEE Transactions on Games*, in press. [Paper](https://arxiv.org/abs/2508.09860)
 
-In-Chang Baek<sup>*</sup>, Seoyoung Lee<sup>*</sup>, Sung-Hyun Kim, Geumhwan Hwang, KyungJoong Kim
 
-<sub><sup>*</sup> Equal contribution.</sub>
+In-Chang Baek*, Seoyoung Lee*, Sung-Hyun Kim, Geumhwan Hwang, KyungJoong Kim (\**Equal contribution.*)
 
-IEEE Transactions on Games, in press. [Paper](https://arxiv.org/abs/2508.09860)
+
+---
 
 ![VIPCGRL architecture](./instruct_rl/architecture.png)
 
